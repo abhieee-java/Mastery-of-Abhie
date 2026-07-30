@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Profile README Architect",
+  "description": "Generator for animated, futuristic, and data-driven GitHub profile READMEs with real-time preview, stats cards, widgets, and Markdown output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
