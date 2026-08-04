@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/abhieee-java">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=4000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&height=70&lines=Developer+Abhie+%2F%2F+Full-Stack+%26+AI+Engineer;Building+High-Speed+Web+Apps+%26+Custom+AI+Models;Python+Automation+%E2%80%A2+Scrapers+%E2%80%A2+React+%E2%80%A2+ML;Gemini+Flash+Assistants+%26+Hardware+Systems" alt="Typing SVG Header" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=4000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&height=70&lines=Hi+there!+I'm+Developer+Abhie;GitHub+Profile%3A+17+Repositories;Building+High+Quality+Open+Source+Code" alt="Typing SVG Header" />
   </a>
 </p>
 
